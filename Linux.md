@@ -19,5 +19,6 @@ Now that you have your compiler built you can go ahead and make a program using 
 
 `./compiler bin < filename.rs > output.chop`   
 
-**filename.rs** being any program written in rattlesnake, and **output.chop** the name of the binary file you want, the name of the output file can be anything you want, *for convention's sake, please have the termination be .chop*
+**filename.rs** being any program written in rattlesnake, and **output.chop** the name of the binary file you want, the name of the output file can be anything you want.  
+*for convention's sake, please have the termination be .chop*
 
