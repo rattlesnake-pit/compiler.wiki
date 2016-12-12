@@ -87,8 +87,11 @@ The for loop is very similar to languages like java/C/C++ with one difference, y
   {
     print(x)
   }
+}
 ```
-That is completely acceptable rattlesnake syntax
+This is completely acceptable rattlesnake syntax  
+
+
 ```
 {
   for(int i = 0; i < 1; i = i + 1)
