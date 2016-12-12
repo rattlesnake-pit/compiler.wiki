@@ -7,6 +7,3 @@ After that follow the instructions for both windows and linux systems
 * [Linux](Linux)
 * [Windows](Windows)
 
-
-[Language Basics] (Basics)
-
