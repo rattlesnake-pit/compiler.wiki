@@ -115,3 +115,35 @@ This is completely acceptable rattlesnake syntax
 }
 ```
 This is **not** acceptable rattlesnake syntax
+
+
+## Other
+
+Most of these things have been shown in our code examples, but in case they were not exactly clear they will be added in here.  
+
+* Read and Print
+  * read(word)
+  * read(integer)
+  * read(double)
+  * print(word)
+  * print(variables)
+
+Read and print accept any kind of variable, print let's you print constants as well.
+
+For example with arrays:
+
+```
+{
+    int y; int z                                                  
+    z = 3                                                         
+    string word(10)                                               
+    string[5] words(10)                          
+    for (y =0; y <= z; y=y+1)                     
+    { 
+       read(word)
+       words[y] = word                                            
+    }   
+    print(word)                                                   
+    print(y)
+}
+```
