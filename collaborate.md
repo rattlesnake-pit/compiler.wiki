@@ -10,4 +10,6 @@ To contribute all you have to do is:
 * Make the changes/improvements
 * Pull request
 
-After that, we will review your pull request and see if it's a change we want, or if it works correctly. We might ask you to change some things to adhere to the style of coding we've been using, if we do, don't take it the wrong way, we all code differently, but we've been trying to use the same style for all parts of the code (as much as we can, even we don't follow it 100%)
+After that, we will review your pull request and see if it's a change we want, or if it works correctly. 
+
+We might ask you to change some things to adhere to the style of coding we've been using, if we do, don't take it the wrong way, we all code differently, but we've been trying to use the same style for all parts of the code (as much as we can, even we don't follow it 100%)
