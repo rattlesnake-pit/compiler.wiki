@@ -29,3 +29,6 @@ Alternatively you can compile your program to assembly code and then use our *as
 
 Again for convention's sake, we recommend using the file extension .rice for all assembly files
 
+
+Now that you know how to build and run the compiler, go take a look at the (basics)[basic] and learn how to write using the rattlesnake language
+
