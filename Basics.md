@@ -76,6 +76,20 @@ Example:
 The result of running this program would be to print the number 5
 
 ### While loop
+While works very similar to other languages like java/C/C++, it starts with the keyword while, followed by parentesis, a conditional statement and closed by parenthesis, then followed by open brackets a code block and matching brackets.  
+Example:
+
+```
+{
+  int x
+  x = 0
+  while(x < 10)
+  {
+    print(x)
+    x = x + 1
+  }
+}
+```
 
 ### For loop
 The for loop is very similar to languages like java/C/C++ with one difference, you can't declare new variables inside the for loop function. Example:
