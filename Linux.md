@@ -23,3 +23,9 @@ Now that you have your compiler built you can go ahead and make a program using 
 
 *For convention's sake, please have the termination be .chop*
 
+Alternatively you can compile your program to assembly code and then use our *assembler* to get the .chop file. By giving the parameter asm to to the compiler as shown:  
+
+`./compiler asm < filename.rs > output.rice`  
+
+Again for convention's sake, we recommend using the file extension .rice for all assembly files
+
