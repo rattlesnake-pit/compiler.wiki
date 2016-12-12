@@ -33,4 +33,23 @@ In our hello world and general structure of the program explanations we showed h
 
 ## Conditions and loops
 
+### if  
+if statement is defined by the reserved word **if** followed by a parenthesis, boolean expression, then a closing parenthesis, after that a block of code enclosed in brackets defines the instructions that will be executed if the statement is true.  
+
+Example:  
+```
+{
+  int x
+  int y
+  x = 2
+  y = x
+  if(x == y)
+  {
+    print(x)
+  }
+}
+```
+
+This will print x since y and x are the same. Anything that's inside of the matching brackets after the if is to be executed if the statement is true
+
 
