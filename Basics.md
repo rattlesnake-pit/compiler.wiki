@@ -77,3 +77,24 @@ The result of running this program would be to print the number 5
 
 ### While loop
 
+### for loop
+The for loop is very similar to languages like java/C/C++ with one difference, you can't declare new variables inside the for loop function. Example:
+
+```
+{
+  int x
+  for(x = 0; x < 1; x = x + 1)
+  {
+    print(x)
+  }
+```
+That is completely acceptable rattlesnake syntax
+```
+{
+  for(int i = 0; i < 1; i = i + 1)
+  {
+    print(i)
+  }
+}
+```
+This is **not** acceptable rattlesnake syntax
