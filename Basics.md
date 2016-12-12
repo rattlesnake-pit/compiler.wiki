@@ -50,6 +50,30 @@ Example:
 }
 ```
 
-This will print x since y and x are the same. Anything that's inside of the matching brackets after the if is to be executed if the statement is true
+This will print x since y and x are the same. Anything that's inside of the matching brackets after the if is to be executed if the boolean expression is true
 
+### else
+
+The else statement is executed when the if the boolean expression in the if is false
+Example: 
+```
+{
+  int x
+  int y 
+  x = 2
+  y = 5
+  if(x == y)
+  {
+    print(x)
+  }
+  else
+  {
+    print(y)
+  }
+
+}
+```
+The result of running this program would be to print the number 5
+
+### While loop
 
