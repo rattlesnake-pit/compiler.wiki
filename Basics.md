@@ -77,7 +77,7 @@ The result of running this program would be to print the number 5
 
 ### While loop
 
-### for loop
+### For loop
 The for loop is very similar to languages like java/C/C++ with one difference, you can't declare new variables inside the for loop function. Example:
 
 ```
