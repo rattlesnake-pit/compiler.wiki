@@ -7,3 +7,5 @@ After that follow the instructions for both windows and linux systems
 * [Linux](Linux)
 * [Windows](Windows)
 
+
+If you're interested in the technical overview of our compiler please click [here](Technical Overview)
